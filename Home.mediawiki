@@ -2,3 +2,20 @@ Welcome to the MGY441-Bioinformatics-Study wiki!
 
 This will be my journal as I go through the MGY441 Material
 
+
+__TOC__
+
+== My Info ==
+* '''Name:''' Joshua Efe
+* '''Github Handle:''' tsmnbx
+* '''Link to course contents:''' https://github.com/Tsmnbx/BCH441-Review/wiki/A1.-Table-of-Contents
+
+== Journal Entries ==
+
+===Introductory Material===
+
+
+
+
+== Insights ==
+
