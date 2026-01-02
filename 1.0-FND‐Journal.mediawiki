@@ -15,8 +15,8 @@ Started: 2026-01-01 4:39 PM; Completed: 2026-01-01 4:57 PM
 == Progress ==
 #
 === General Notes ===
-;<ref>Your Course Journal
-http://steipe.biochemistry.utoronto.ca/abc/index.php/FND-Journal </ref> as well as ;<ref>Your Course Journal(updated)
+Information came from <ref>Your Course Journal
+http://steipe.biochemistry.utoronto.ca/abc/index.php/FND-Journal </ref> as well as <ref>Your Course Journal(updated)
 http://steipe.biochemistry.utoronto.ca/bio/FND-Journal.html </ref>
 
 We make use of best practices, make sure results are supported by data, and have a robust, testable record of activities
