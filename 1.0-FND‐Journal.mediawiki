@@ -7,7 +7,7 @@ To get used to writing using the MediaWiki format to record progress
 
 === Time ===
 Time estimated: 20 minutes; Taken 18 minutes and  12.72 seconds
-Date started: 2026-01-01 4:39 PM; completed: 2026-01-01 4:57 PM
+Started: 2026-01-01 4:39 PM; Completed: 2026-01-01 4:57 PM
 
 
 
