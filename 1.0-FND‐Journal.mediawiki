@@ -15,15 +15,15 @@ Date started: 2026-01-01 4:39 PM; completed: 2026-01-01 4:57 PM
 == Progress ==
 #
 === General Notes ===
-;Notes From <ref>Your Course Journal
+;<ref>Your Course Journal
 http://steipe.biochemistry.utoronto.ca/abc/index.php/FND-Journal </ref>
 
 as well as:
 
-;Notes From <ref>Your Course Journal(updated)
+;<ref>Your Course Journal(updated)
 http://steipe.biochemistry.utoronto.ca/bio/FND-Journal.html </ref>
 
-We make use of best practices, make sure results are supported by data, and have a robust testable record of activities
+We make use of best practices, make sure results are supported by data, and have a robust, testable record of activities
 
 
 Objective in a brief sentence: what the activity is supposed to achieve
@@ -33,20 +33,19 @@ Estimate the duration how many hours, actually working on the thing and the time
 
 Document procedure succinctly
 
-Document results
+Document results such as:
+
 -Static data: data that does not change over time, like a GenBank Record that can be referenced via a link
 
 -Variable Data, like BLAST search results, which may change over time
 
 -Analysis results
- Results of a sequence analysis 
+Results of a sequence analysis 
 
 
 Conclusions
 
 Tools can give you the probability of something being true, but you have to make the final call
-
-
 
 
 Interpret your results 
@@ -63,7 +62,5 @@ Cross references
 
 == Conclusion and outlook ==
 * Overall, this was a pretty straightforward lesson and a good reintroduction to writing on a wiki and a reminder of what to think about 
-* 
-*
 == Notes and References ==
 <references /> 
